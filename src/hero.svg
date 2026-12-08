@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hi, I&apos;m Omprakash. AI &amp; Software Engineer at RIT Bangalore. I build distributed systems and developer tools.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#171720"/></pattern>
+<linearGradient id="grad-accent" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#818cf8"/></linearGradient>
+<linearGradient id="grad-bar" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="grad-mint" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+</defs><rect width="1200" height="300" rx="22" fill="#050507"/><rect width="1200" height="300" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="299" rx="21.5" fill="none" stroke="#1f1f2a"/>
+<g class="up" transform="translate(40,52) scale(.72)"><path d="M44 18 H156 V122 C156 152 130 170 100 182 C70 170 44 152 44 122 Z" fill="none" stroke="#f4f4f6" stroke-width="8"/>
+<clipPath id="crin"><path d="M60 34 H140 V120 C140 142 122 156 100 165 C78 156 60 142 60 120 Z"/></clipPath>
+<g clip-path="url(#crin)">
+  <rect x="60" y="34" width="80" height="8" fill="url(#grad-accent)"/>
+  <rect x="64" y="54" width="32" height="96" rx="16" fill="none" stroke="#f4f4f6" stroke-width="11"/>
+  <path d="M108 50 H134 A14 14 0 0 1 134 94 H119 V154 H108 Z" fill="#22d3ee"/>
+  <rect x="119" y="61" width="12" height="22" rx="6" fill="#050507"/>
+</g></g>
+<text x="206" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.2" fill="#f4f4f6" style="animation-delay:.1s">Hi, I&apos;m</text>
+<rect x="404" y="60" width="380" height="76" rx="12" fill="url(#grad-accent)" class="up" style="animation-delay:.2s"/>
+<text x="594" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.0" fill="#050507" text-anchor="middle" style="animation-delay:.2s">Omprakash</text>
+<text x="208" y="176" class="s up" font-size="22" fill="#a3a3b5" style="animation-delay:.3s">AI &amp; Software Engineer · CS @ RIT Bangalore. Building distributed systems &amp; dev tools.</text>
+<g class="up" style="animation-delay:0.45s"><rect x="208" y="214" width="117" height="36" rx="18" fill="#0d0d12" stroke="#22d3ee"/><text x="224" y="237" class="m" font-size="14" fill="#22d3ee">ai systems</text></g><g class="up" style="animation-delay:0.53s"><rect x="337.0" y="214" width="142" height="36" rx="18" fill="#0d0d12" stroke="#2a2a38"/><text x="353.0" y="237" class="m" font-size="14" fill="#f4f4f6">rust &amp; python</text></g><g class="up" style="animation-delay:0.61s"><rect x="491.5" y="214" width="160" height="36" rx="18" fill="#0d0d12" stroke="#2a2a38"/><text x="507.5" y="237" class="m" font-size="14" fill="#f4f4f6">android &amp; linux</text></g><g class="up" style="animation-delay:0.69s"><rect x="663.0" y="214" width="126" height="36" rx="18" fill="#0d0d12" stroke="#2a2a38"/><text x="679.0" y="237" class="m" font-size="14" fill="#f4f4f6">open source</text></g>
+<g class="st"><g transform="rotate(-4 1030 70)"><rect x="916" y="44" width="228" height="50" rx="10" fill="#22d3ee"/><text x="1030" y="76" class="m" font-size="18" font-weight="700" fill="#050507" text-anchor="middle">omprakash.is-a.dev</text></g></g>
+</svg>

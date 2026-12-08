@@ -1,4 +1,2 @@
-requests
-pillow
-python-dateutil
-lxml
+fonttools
+brotli

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="580" height="230" role="img" aria-label="191 active days in the last year, best streak 16 days, 12 followers.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.bar{transform-box:fill-box;transform-origin:left;animation:gr 1.2s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes gr{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#171720"/></pattern>
+<linearGradient id="grad-accent" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#818cf8"/></linearGradient>
+<linearGradient id="grad-bar" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="grad-mint" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+</defs><rect width="580" height="230" rx="22" fill="#050507"/><rect width="580" height="230" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="229" rx="21.5" fill="none" stroke="#1f1f2a"/>
+<text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="#a3a3b5" letter-spacing=".5">CONSISTENCY · LAST 365 DAYS</text>
+<text x="46" y="128" class="s up" font-size="62" font-weight="800" letter-spacing="-2.4" fill="#f4f4f6" style="animation-delay:.1s">191<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="#a3a3b5" dx="14">active days</tspan></text>
+<rect x="48" y="152" width="484" height="10" rx="5" fill="#16161f"/><rect x="48" y="152" width="253.3" height="10" rx="5" fill="url(#grad-mint)" class="bar"/>
+<text x="48" y="194" class="m" font-size="14" fill="#6b6b7e">streak 4d · best 16d · 12 followers</text>
+<g class="up" style="animation-delay:.5s"><rect x="420" y="40" width="112" height="36" rx="10" fill="#22d3ee"/><text x="476" y="64" class="m" font-size="15" font-weight="700" fill="#050507" text-anchor="middle">follow →</text></g>
+</svg>
