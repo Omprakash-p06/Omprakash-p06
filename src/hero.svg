@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hi, I&apos;m Omprakash. AI &amp; Software Engineer at RIT Bangalore. I build distributed systems and developer tools.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hi, I&apos;m Omprakash Panda. AI &amp; Software Engineer at RIT Bangalore. I build distributed systems and developer tools.">
 <style>
 /*FONTS*/
 .s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
@@ -22,9 +22,9 @@
   <path d="M108 50 H134 A14 14 0 0 1 134 94 H119 V154 H108 Z" fill="#22d3ee"/>
   <rect x="119" y="61" width="12" height="22" rx="6" fill="#050507"/>
 </g></g>
-<text x="206" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.2" fill="#f4f4f6" style="animation-delay:.1s">Hi, I&apos;m</text>
-<rect x="404" y="60" width="380" height="76" rx="12" fill="url(#grad-accent)" class="up" style="animation-delay:.2s"/>
-<text x="594" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.0" fill="#050507" text-anchor="middle" style="animation-delay:.2s">Omprakash</text>
+<text x="206" y="114" class="s up" font-size="52" font-weight="800" letter-spacing="-1.8" fill="#f4f4f6" style="animation-delay:.1s">Hi, I&apos;m</text>
+<rect x="368" y="64" width="468" height="68" rx="12" fill="url(#grad-accent)" class="up" style="animation-delay:.2s"/>
+<text x="602" y="114" class="s up" font-size="52" font-weight="800" letter-spacing="-1.6" fill="#050507" text-anchor="middle" style="animation-delay:.2s">Omprakash Panda</text>
 <text x="208" y="176" class="s up" font-size="22" fill="#a3a3b5" style="animation-delay:.3s">AI &amp; Software Engineer · CS @ RIT Bangalore. Building distributed systems &amp; dev tools.</text>
 <g class="up" style="animation-delay:0.45s"><rect x="208" y="214" width="117" height="36" rx="18" fill="#0d0d12" stroke="#22d3ee"/><text x="224" y="237" class="m" font-size="14" fill="#22d3ee">ai systems</text></g><g class="up" style="animation-delay:0.53s"><rect x="337.0" y="214" width="142" height="36" rx="18" fill="#0d0d12" stroke="#2a2a38"/><text x="353.0" y="237" class="m" font-size="14" fill="#f4f4f6">rust &amp; python</text></g><g class="up" style="animation-delay:0.61s"><rect x="491.5" y="214" width="160" height="36" rx="18" fill="#0d0d12" stroke="#2a2a38"/><text x="507.5" y="237" class="m" font-size="14" fill="#f4f4f6">android &amp; linux</text></g><g class="up" style="animation-delay:0.69s"><rect x="663.0" y="214" width="126" height="36" rx="18" fill="#0d0d12" stroke="#2a2a38"/><text x="679.0" y="237" class="m" font-size="14" fill="#f4f4f6">open source</text></g>
 <g class="st"><g transform="rotate(-4 1030 70)"><rect x="916" y="44" width="228" height="50" rx="10" fill="#22d3ee"/><text x="1030" y="76" class="m" font-size="18" font-weight="700" fill="#050507" text-anchor="middle">omprakash.is-a.dev</text></g></g>

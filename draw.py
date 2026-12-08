@@ -115,7 +115,7 @@ write_svg(
     HEAD.format(
         w=1200,
         h=300,
-        a=esc("Hi, I'm Omprakash. AI & Software Engineer at RIT Bangalore. I build distributed systems and developer tools."),
+        a=esc("Hi, I'm Omprakash Panda. AI & Software Engineer at RIT Bangalore. I build distributed systems and developer tools."),
         css='.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}'
             '@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}',
     )
@@ -123,9 +123,9 @@ write_svg(
     + card(1200, 300)
     + f'''
 <g class="up" transform="translate(40,52) scale(.72)">{CREST}</g>
-<text x="206" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.2" fill="{TEXT}" style="animation-delay:.1s">Hi, I&apos;m</text>
-<rect x="404" y="60" width="380" height="76" rx="12" fill="url(#grad-accent)" class="up" style="animation-delay:.2s"/>
-<text x="594" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.0" fill="{ON_ACCENT}" text-anchor="middle" style="animation-delay:.2s">Omprakash</text>
+<text x="206" y="114" class="s up" font-size="52" font-weight="800" letter-spacing="-1.8" fill="{TEXT}" style="animation-delay:.1s">Hi, I&apos;m</text>
+<rect x="368" y="64" width="468" height="68" rx="12" fill="url(#grad-accent)" class="up" style="animation-delay:.2s"/>
+<text x="602" y="114" class="s up" font-size="52" font-weight="800" letter-spacing="-1.6" fill="{ON_ACCENT}" text-anchor="middle" style="animation-delay:.2s">Omprakash Panda</text>
 <text x="208" y="176" class="s up" font-size="22" fill="{TEXT_SEC}" style="animation-delay:.3s">AI &amp; Software Engineer · CS @ RIT Bangalore. Building distributed systems &amp; dev tools.</text>
 {''.join(chip_svgs)}
 <g class="st"><g transform="rotate(-4 1030 70)"><rect x="916" y="44" width="228" height="50" rx="10" fill="{ACCENT}"/><text x="1030" y="76" class="m" font-size="18" font-weight="700" fill="{ON_ACCENT}" text-anchor="middle">omprakash.is-a.dev</text></g></g>

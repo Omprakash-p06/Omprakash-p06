@@ -1,4 +1,4 @@
-<a href="https://omprakash.is-a.dev"><img src="img/hero.svg" width="100%" alt="Hi, I'm Omprakash. AI & Software Engineer at RIT Bangalore. Building distributed systems and dev tools."></a>
+<a href="https://omprakash.is-a.dev"><img src="img/hero.svg" width="100%" alt="Hi, I'm Omprakash Panda. AI & Software Engineer at RIT Bangalore. Building distributed systems and dev tools."></a>
 
 <p align="center">
   <a href="https://omprakash.is-a.dev"><img src="img/btn-site.svg" height="40" alt="omprakash.is-a.dev"></a>
