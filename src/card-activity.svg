@@ -17,6 +17,6 @@
 <text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="#a3a3b5" letter-spacing=".5">CONSISTENCY · LAST 365 DAYS</text>
 <text x="46" y="128" class="s up" font-size="62" font-weight="800" letter-spacing="-2.4" fill="#f4f4f6" style="animation-delay:.1s">203<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="#a3a3b5" dx="14">active days</tspan></text>
 <rect x="48" y="152" width="484" height="10" rx="5" fill="#16161f"/><rect x="48" y="152" width="269.2" height="10" rx="5" fill="url(#grad-mint)" class="bar"/>
-<text x="48" y="194" class="m" font-size="14" fill="#6b6b7e">streak 1d · best 17d · 12 followers</text>
+<text x="48" y="194" class="m" font-size="14" fill="#6b6b7e">streak 0d · best 17d · 12 followers</text>
 <g class="up" style="animation-delay:.5s"><rect x="420" y="40" width="112" height="36" rx="10" fill="#22d3ee"/><text x="476" y="64" class="m" font-size="15" font-weight="700" fill="#050507" text-anchor="middle">follow →</text></g>
 </svg>
